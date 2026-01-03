@@ -1,9 +1,9 @@
 name: Playwright Tests
 on:
   push:
-    branches: [ main, master ]
+    branches: [ main, master, feat/ak/TL-19MAKSIMTSERNJAKOV ]
   pull_request:
-    branches: [ main, master ]
+    branches: [ main, master, feat/ak/TL-19MAKSIMTSERNJAKOV ]
 jobs:
   test:
     timeout-minutes: 60
